@@ -8,4 +8,4 @@ javac -d out $(find src -name "*.java")
 HARITA="${1:-harita.txt}"
 KOMUTLAR="${2:-komutlar.txt}"
 
-java -cp out motor.Main "$HARITA" "$KOMUTLAR" ${3:+"$3"}
+java -cp out engine.Main "$HARITA" "$KOMUTLAR" ${3:+"$3"}
